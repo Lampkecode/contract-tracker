@@ -14,6 +14,10 @@ Single user, runs on your machine. No accounts, no hosting, no auto-bidding.
 > tracks your status — you respond through SAM.gov yourself. Most awards require an
 > **active SAM.gov entity registration (UEI)**; the app flags this on every opportunity.
 
+![Opportunities list with filters and fit scores](docs/screenshots/opportunities.png)
+
+<img src="docs/screenshots/detail.png" width="560" alt="Opportunity detail with fit score and pipeline tracking">
+
 ## Stack
 
 TypeScript end-to-end: Node + Express + better-sqlite3 (backend), React + Vite
